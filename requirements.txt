@@ -1,0 +1,1 @@
+# Core uses Python standard library. Install FFmpeg separately.

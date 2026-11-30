@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclipper"
+version = "0.1.0"
+description = "A local-first starter tool for creating vertical clips from permitted video sources."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "OpenClipper contributors"}]
+dependencies = []
+
+[project.scripts]
+openclipper = "openclipper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["openclipper*"]
